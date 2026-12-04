@@ -4,310 +4,307 @@
         <title>sina news</title>
         <link>https://abuqi.github.io/sina-news</link>
         <description>sina news zhibo</description>
-        <lastBuildDate>Thu, 03 Dec 2026 04:44:50 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 05:48:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>sina news feed generator</generator>
         <language>zh-CN</language>
         <atom:link href="https://abuqi.github.io/sina-news/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[【国科微：端侧AI芯片GK6950系列等产品及方案预计明年正式推出】有投资者向国科微（300672.SZ）提问，自研第四代NPU数据流架构，适配机器人、具身智能场景VLM/VLA视觉语言模型，面向人形机器人、具身交互设备。目前有具体合作客户吗？12月3日，公司回答表示，面向人机交互与具身智能应用，公司规划了端侧AI芯片GK6950系列，并配套设计GK-VGGT-SLAM流式空间推理方案。GK6950系列基于新一代端侧AI NPU架构，提供10 TOPS稠密INT8算力，支持INT4、INT8、INT16与FP16混合精度计算，以统一架构覆盖视觉感知、Transformer与大模型推理，以及物理AI推理等负载；GK-VGGT-SLAM采用纯自回归式流式因果重建机制，每次推理仅使用当前及已获得的历史观测，不访问未来信息，在视频采集过程中实时还原场景三维结构，实现“所见即所建”。GK6950系列以新一代AI NPU架构构建算力底座，让视觉感知、交互推理与空间几何计算在同一平台协同运行；GK-VGGT-SLAM以流式因果重建与分层几何记忆，让机器人在持续行动中实时获得稳定、可更新的三维空间信息；模型轻量化方向的视觉初始化与多层几何知识迁移研究，则致力于在压缩模型规模的同时，保持跨场景的几何能力。上述产品及方案预计明年正式推出。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9072611.d.html</link>
-            <guid>5256190</guid>
-            <pubDate>Thu, 03 Dec 2026 04:44:15 GMT</pubDate>
+            <title><![CDATA[消息人士称，日本央行认为通胀风险正在上升，但不存在薪资-物价螺旋上升。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2591402.d.html</link>
+            <guid>5258559</guid>
+            <pubDate>Fri, 04 Dec 2026 05:48:48 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【李斌：2028年以后打开海外增长空间，在中国能赢海外也有信心】蔚来近日发布2026年三季度财报。财报发布后，蔚来举办小范围媒体沟通会。谈及海外市场，蔚来创始人、董事长、CEO李斌给出了几个关键词：长期规划，周密准备，保持耐心。他表示，蔚来会根据各地纯电渗透率的节奏，会着眼于在2028年以后打开新的增长空间。李斌提到，蔚来会以乐道品牌为主去做全球市场，现在也在基于乐道接下来的产品去做全球市场进入的准备。资源是有限的，钱到底花在哪里，没有办法一口吃下一个胖子。“中国同行这几年在全球市场取得了很多的进展，确实非常替他们高兴。我们现在就是非常耐心的，市场永远在那，你就是什么时候去都有人买车，重要的是你要有竞争力。所以没有关系，慢慢来。还有一点在中国能够竞争赢，你觉得在哪里还不能赢，这才是核心，中国就是全球最激烈的市场，在中国能赢一定说明我们做对了一些事情，凭什么没有信心。”]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9071661.d.html</link>
-            <guid>5256189</guid>
-            <pubDate>Thu, 03 Dec 2026 04:42:36 GMT</pubDate>
+            <title><![CDATA[中证500ETF南方（510500）、沪深300ETF华泰柏瑞(510300)、科创50ETF易方达（588080）、上证50ETF华夏（510050）等多只宽基ETF午后集体放量。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9859130.d.html</link>
+            <guid>5258558</guid>
+            <pubDate>Fri, 04 Dec 2026 05:48:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[据一位泰国政府官员透露，泰国计划在下一财年将预算赤字缩小至国内生产总值的3.2%左右，以维持财政纪律。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9070909.d.html</link>
-            <guid>5256188</guid>
-            <pubDate>Thu, 03 Dec 2026 04:41:18 GMT</pubDate>
+            <title><![CDATA[菲律宾经济部长：2027年有望成为重建信心、重振投资、恢复经济动能之年。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9858529.d.html</link>
+            <guid>5258557</guid>
+            <pubDate>Fri, 04 Dec 2026 05:47:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[TD Cowen将梅西百货目标价从 25 美元下调至 22 美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6382379.d.html</link>
-            <guid>5256187</guid>
-            <pubDate>Thu, 03 Dec 2026 04:40:40 GMT</pubDate>
+            <title><![CDATA[MSCI亚太指数下跌2%至248.26点。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2590415.d.html</link>
+            <guid>5258556</guid>
+            <pubDate>Fri, 04 Dec 2026 05:47:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[富士胶片：将向ARF光刻胶公司投资180亿日元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2292487.d.html</link>
-            <guid>5256186</guid>
-            <pubDate>Thu, 03 Dec 2026 04:38:38 GMT</pubDate>
+            <title><![CDATA[【长江证券等在宜昌成立数据产投基金】企查查APP显示，近日，宜昌数据产业投资基金合伙企业（有限合伙）成立，经营范围包含：创业投资（限投资未上市企业）。企查查股权穿透显示，该企业由长江证券全资子公司长江成长资本投资有限公司等共同出资。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2589885.d.html</link>
+            <guid>5258553</guid>
+            <pubDate>Fri, 04 Dec 2026 05:46:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[富士胶片：加大对先进光刻胶的投资，加强研发设施建设等。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9068927.d.html</link>
-            <guid>5256185</guid>
-            <pubDate>Thu, 03 Dec 2026 04:38:30 GMT</pubDate>
+            <title><![CDATA[韩国交易所启动侧车机制，暂停KOSPI指数程序化卖盘。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5812016.d.html</link>
+            <guid>5258552</guid>
+            <pubDate>Fri, 04 Dec 2026 05:43:48 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[沃尔玛任命印度电商业务 FLIPKART 新任首席执行官。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqep0456714.d.html</link>
-            <guid>5256184</guid>
-            <pubDate>Thu, 03 Dec 2026 04:38:16 GMT</pubDate>
+            <title><![CDATA[摩根士丹利将Rivian评级上调至“均配”，目标价14美元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5811322.d.html</link>
+            <guid>5258551</guid>
+            <pubDate>Fri, 04 Dec 2026 05:42:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【速卖通YouTube合作后首个黑五，5万博主视频挂链】12月3日消息，界面新闻从阿里旗下跨境电商平台速卖通AliExpress平台获悉，和YouTube达成合作仅1个月，黑五大促中，英国、德国、巴西、美国四大市场就有超5万名YouTube创作者在视频中挂出速卖通商品，相关视频观看次数近4亿；双方合作还新增西班牙、波兰、阿联酋、沙特、智利五个国家。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2289473.d.html</link>
-            <guid>5256182</guid>
-            <pubDate>Thu, 03 Dec 2026 04:34:19 GMT</pubDate>
+            <title><![CDATA[中证1000股指期货(IM)主力合约日内跌超4%，现报6032.6点。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2587217.d.html</link>
+            <guid>5258550</guid>
+            <pubDate>Fri, 04 Dec 2026 05:42:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【中国海军“吉祥方舟”号医院船访问纳米比亚 】当地时间12月2日，执行“和谐使命-2026”任务的中国海军“吉祥方舟”号医院船抵达纳米比亚鲸湾港，开始进行友好访问并提供医疗服务。这是中国海军医院船首次访问纳米比亚。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9064971.d.html</link>
-            <guid>5256181</guid>
-            <pubDate>Thu, 03 Dec 2026 04:33:09 GMT</pubDate>
+            <title><![CDATA[创业板指跌4.00%，现报2365.805点；上证指数跌1.48%，现报3609.691点；深证成指跌2.91%，现报10713.783点。]]></title>
+            <guid>5258549</guid>
+            <pubDate>Fri, 04 Dec 2026 05:41:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[巴基斯坦KSE-100指数下跌1%，至175,264.50。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2287881.d.html</link>
-            <guid>5256180</guid>
-            <pubDate>Thu, 03 Dec 2026 04:32:33 GMT</pubDate>
+            <title><![CDATA[恒生科技指数跌超2%，现报3447.090点；恒生指数现跌1.127%。]]></title>
+            <guid>5258548</guid>
+            <pubDate>Fri, 04 Dec 2026 05:41:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国石油天然气集团公司研究部门表示，在基准情景下，中国天然气需求将在2035-2040年达到约6000-6500亿立方米的峰值。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2287646.d.html</link>
-            <guid>5256179</guid>
-            <pubDate>Thu, 03 Dec 2026 04:32:13 GMT</pubDate>
+            <title><![CDATA[菲律宾经济部长：菲律宾经济可在2027年重拾增长动能。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2585152.d.html</link>
+            <guid>5258547</guid>
+            <pubDate>Fri, 04 Dec 2026 05:40:18 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国石油天然气集团公司研究部门：2040年，交通运输行业将占中国石油消费量的33%左右，2060年将占近20%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6378125.d.html</link>
-            <guid>5256178</guid>
-            <pubDate>Thu, 03 Dec 2026 04:32:07 GMT</pubDate>
+            <title><![CDATA[【中科蓝讯、华宝新能等成立聚源恒芯创投基金】企查查APP显示，近日，聚源恒芯（深圳）创业投资基金合伙企业（有限合伙）成立，经营范围包含：以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该企业由中科蓝讯、华宝新能等共同出资。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2584848.d.html</link>
+            <guid>5258546</guid>
+            <pubDate>Fri, 04 Dec 2026 05:40:02 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国石油天然气集团公司研究部门表示，随着交通电气化加速，中国的石油需求将逐渐从交通燃料转向石化原料。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9063711.d.html</link>
-            <guid>5256177</guid>
-            <pubDate>Thu, 03 Dec 2026 04:31:33 GMT</pubDate>
+            <title><![CDATA[【铜箔/覆铜板板块震荡走弱，德福科技跌超10%】铜箔/覆铜板板块震荡走弱，德福科技跌超10%，宝鼎科技、方邦股份、铜冠铜箔、沃格光电、超声电子等跟跌。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmn9664426.d.html</link>
+            <guid>5258545</guid>
+            <pubDate>Fri, 04 Dec 2026 05:39:52 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国石油天然气集团公司研究部门表示，由于人口达峰和经济结构调整削弱需求增长，中国石油需求将在2026-2030年期间见顶，2030年将达到约7亿吨。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2286813.d.html</link>
-            <guid>5256176</guid>
-            <pubDate>Thu, 03 Dec 2026 04:30:59 GMT</pubDate>
+            <title><![CDATA[白银连续主力合约日内跌3%，现报10303.00元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5808143.d.html</link>
+            <guid>5258544</guid>
+            <pubDate>Fri, 04 Dec 2026 05:39:49 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【中嘉博创：截至目前未开展6G相关业务】中嘉博创(000889)12月3日在互动平台表示，公司主营业务为通信网络维护及信息智能传输，截至目前未开展6G相关业务，亦未取得与6G相关的实质性订单。关于商业航天通信、人工智能、机器人等业务方向，公司目前不存在应披露而未披露的相关计划。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9062841.d.html</link>
-            <guid>5256175</guid>
-            <pubDate>Thu, 03 Dec 2026 04:30:14 GMT</pubDate>
+            <title><![CDATA[印尼警方：巴布亚骚乱死亡人数达62人。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmn9663440.d.html</link>
+            <guid>5258543</guid>
+            <pubDate>Fri, 04 Dec 2026 05:38:14 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[台湾证交所加权股价指数上涨2.1%至42,113.81点。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2285933.d.html</link>
-            <guid>5256174</guid>
-            <pubDate>Thu, 03 Dec 2026 04:29:41 GMT</pubDate>
+            <title><![CDATA[中证1000指数期货连续主力合约日内跌4%，现报6043.00点。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2583025.d.html</link>
+            <guid>5258542</guid>
+            <pubDate>Fri, 04 Dec 2026 05:37:41 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国石油经济技术研究院：基准情景下，全球石油需求将在2035年达到约48亿吨的峰值，比此前预测提前五年。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9062378.d.html</link>
-            <guid>5256173</guid>
-            <pubDate>Thu, 03 Dec 2026 04:29:37 GMT</pubDate>
+            <title><![CDATA[菲律宾经济部长：制约经济增长的因素开始缓解。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5806474.d.html</link>
+            <guid>5258541</guid>
+            <pubDate>Fri, 04 Dec 2026 05:37:39 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【无锡振华：与上海汽车合作紧密，订单稳定】无锡振华在2026年第三季度业绩说明会上表示，上海汽车在公司客户体系中常年保持核心地位，是公司重要的战略合作伙伴，目前公司与上海汽车合作紧密，订单稳定，为公司经营成果提供重要支持。在2026年度中，新能源汽车的市场渗透率已长期保持在50%以上，新能源汽车作为汽车产业产销量的重要增长极，也是公司未来持续关注的重点。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2285257.d.html</link>
-            <guid>5256172</guid>
-            <pubDate>Thu, 03 Dec 2026 04:29:06 GMT</pubDate>
+            <title><![CDATA[【港股AI算力硬件股跌幅扩大 长飞光纤光缆跌超12%】港股AI算力硬件股午后跌幅扩大，截至发稿长飞光纤光缆(06869.HK)跌12.07%，建滔积层板(01888.HK)跌9.13%，建滔集团(00148.HK)跌7.99%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5806070.d.html</link>
+            <guid>5258540</guid>
+            <pubDate>Fri, 04 Dec 2026 05:36:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【澳大利亚批准一大型煤炭项目运营期延至2040年代】澳大利亚已批准一项大型煤矿项目的延期申请，允许其生产运营延续至2040年代，尽管该国一直倡导在国内外削减温室气体排放。国家环境保护局已批准由兖煤澳大利亚有限公司（Yancoal Australia Ltd.）和嘉能可（Glencore Plc）共同拥有的“猎人谷运营项目”（Hunter Valley Operations），允许其开采约4.3亿吨煤炭直至2045年。这座位于新南威尔士州的露天煤矿早在20世纪40年代便开始产煤，此前计划最迟于2030年关闭。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6376290.d.html</link>
-            <guid>5256171</guid>
-            <pubDate>Thu, 03 Dec 2026 04:27:55 GMT</pubDate>
+            <title><![CDATA[日经225指数向下跌破60000点，最新报59993.43点，日内下跌2.62%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2582562.d.html</link>
+            <guid>5258539</guid>
+            <pubDate>Fri, 04 Dec 2026 05:36:40 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【集装箱运输电子数据交换国家标准发布 】记者3日从国家市场监督管理总局了解到，市场监管总局（国家标准委）近日批准发布《集装箱运输电子数据交换 运输计划及实施信息报文》（GB/T 22434—2026）和《集装箱运输电子数据交换 堆存报告报文》（GB/T 22433—2026），2项国家标准将自2027年2月1日起实施。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9060639.d.html</link>
-            <guid>5256170</guid>
-            <pubDate>Thu, 03 Dec 2026 04:27:44 GMT</pubDate>
+            <title><![CDATA[基准伦敦金属交易所（LME）期锡 <CMZN3> 下跌逾 5%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9851992.d.html</link>
+            <guid>5258538</guid>
+            <pubDate>Fri, 04 Dec 2026 05:36:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[恒富控股股份将于12月3日下午1时恢复交易。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2283821.d.html</link>
-            <guid>5256169</guid>
-            <pubDate>Thu, 03 Dec 2026 04:27:21 GMT</pubDate>
+            <title><![CDATA[现货白银日内跌5%，现报43.58美元/盎司。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2582297.d.html</link>
+            <guid>5258537</guid>
+            <pubDate>Fri, 04 Dec 2026 05:36:17 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【加拿大全球事务部：网络泄露事件波及海量文件】加拿大全球事务部2日发表声明说，经调查，该部门11月25日发生的网络泄露事件波及约4600名个人或机构，约12.5万份文件受到影响。声明说，此次数据泄露涉及全球事务部的“新出口管制在线”系统，即处理受控商品与技术出口许可证申请的官方在线平台。目前，该部门已直接联系所有受影响个人和机构并通报相关情况，同时与加拿大网络安全中心密切合作，加强网络系统防护。声明还说，网络攻击是一个全球性问题，随着新技术和人工智能的发展，此类威胁将变得愈发普遍。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2282693.d.html</link>
-            <guid>5256168</guid>
-            <pubDate>Thu, 03 Dec 2026 04:25:31 GMT</pubDate>
+            <title><![CDATA[纽约期金失守3670美元/盎司，日内跌2.68%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmn9662366.d.html</link>
+            <guid>5258536</guid>
+            <pubDate>Fri, 04 Dec 2026 05:36:09 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【百度在广东成立智能云科技公司，注册资本500万】天眼查App显示，近日，百度智能云（广东）科技有限公司成立，法定代表人为吴军华，注册资本500万人民币，经营范围包括软件开发、计算机软硬件及辅助设备批发、计算机软硬件及辅助设备零售等，由北京百度网讯科技有限公司全资持股。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9057540.d.html</link>
-            <guid>5256167</guid>
-            <pubDate>Thu, 03 Dec 2026 04:23:33 GMT</pubDate>
+            <title><![CDATA[【重庆发布空天信息两张清单：16项场景需求投资超亿元】据重庆日报，12月4日，在2026空天信息产业国际生态大会上，重庆市发展改革委主任高健发布空天信息重大场景成果及需求清单，围绕通信、导航、遥感、多跨集成四大方向，一次性亮出9项已落地案例和16项待合作需求。需求清单聚焦北斗高精度定位导航、遥感与数字孪生、卫星互联网、集成应用四类，遴选地灾高精度监测、高层建筑消防、货运物流调度、桥梁智能建造、空水融合感知、城市交通疏运等16项场景，项目投资需求超亿元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2582086.d.html</link>
+            <guid>5258535</guid>
+            <pubDate>Fri, 04 Dec 2026 05:35:57 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【巴拿马运河或于明年初再减船舶通行名额 】巴拿马运河管理局局长伊利娅·埃斯皮诺日前表示，受降雨不足影响，巴拿马运河可能于2027年1月或2月将每日船舶通行名额由34个减至32个。埃斯皮诺1日在首都巴拿马城出席活动时说，今年11月是巴拿马运河流域有记录以来最干旱的11月。运河管理局将于今后几天就削减船舶通行名额发布通知，但12月仍将维持每日34个通行名额。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9056596.d.html</link>
-            <guid>5256166</guid>
-            <pubDate>Thu, 03 Dec 2026 04:22:09 GMT</pubDate>
+            <title><![CDATA[现货黄金失守3650美元/盎司，日内跌2.28%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5805511.d.html</link>
+            <guid>5258534</guid>
+            <pubDate>Fri, 04 Dec 2026 05:35:52 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[据共同社报道：日本将在未来五年内投资3000亿日元，加快开发南鸟岛近海海底发现的稀土资源。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2277751.d.html</link>
-            <guid>5256165</guid>
-            <pubDate>Thu, 03 Dec 2026 04:18:38 GMT</pubDate>
+            <title><![CDATA[台湾证交所加权股价指数收低2.6%报40,963.46。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9851247.d.html</link>
+            <guid>5258533</guid>
+            <pubDate>Fri, 04 Dec 2026 05:35:08 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【镭神技术IPO辅导状态变更为“辅导验收”】12月2日，证监会网站显示，镭神技术（深圳）股份有限公司（简称“镭神技术”）IPO辅导状态由“辅导备案”变更为“辅导验收”，辅导机构为国泰海通。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6371823.d.html</link>
-            <guid>5256164</guid>
-            <pubDate>Thu, 03 Dec 2026 04:18:19 GMT</pubDate>
+            <title><![CDATA[【五菱缤果Pro累计销量突破10万台】据上汽通用五菱汽车消息，旗下五菱缤果Pro上市至今累计销量突破10万台。该车提供330km、403km两种续航选择，共推出八款配置，售价5.68万元-7.38万元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5804381.d.html</link>
+            <guid>5258532</guid>
+            <pubDate>Fri, 04 Dec 2026 05:34:19 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【李斌：三季度蔚来品牌中国平均成交价43.2万元，在主流高端品牌排名第一】蔚来近日财报发布后，蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO李斌提到，蔚来旗下三个品牌在各自的细分市场坚持高端定位，并取得了份额的持续提升，前三个季度都是同比量价齐升。从蔚来品牌来看，今年1到10月份，在成交价35万以上的乘用车市场，是不分能源形式位列第一。成交价30万以上的新能源市场，蔚来品牌销量占比是17.4%也是位列第一。纯电市场，成交价30万以上的纯电市场，销量占比接近40%，这个领先优势是非常明显的。而且三季度在中国的终端平均成交价是43.2万元，超过奔驰15%，超过宝马40%，超过奥迪65%，持续在主流高端品牌当中排名第一，10月份平均成交价进一步上升至44.2万元。（新浪科技）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2276327.d.html</link>
-            <guid>5256163</guid>
-            <pubDate>Thu, 03 Dec 2026 04:16:12 GMT</pubDate>
+            <title><![CDATA[韩国KOSPI指数跌幅扩大至4.6%，芯片制造商股价下滑。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9850171.d.html</link>
+            <guid>5258531</guid>
+            <pubDate>Fri, 04 Dec 2026 05:33:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[日东电工拟斥资420亿日元，投向芯片贴装用薄型基板，拟到2030财年实现薄型基板销售额达350亿日元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6370897.d.html</link>
-            <guid>5256162</guid>
-            <pubDate>Thu, 03 Dec 2026 04:15:57 GMT</pubDate>
+            <title><![CDATA[【贵金属板块跌幅扩大，兴业银锡跌超9%】贵金属板块跌幅扩大，兴业银锡跌超9%，株冶集团、晓程科技、招金黄金、湖南白银纷纷下挫。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2579805.d.html</link>
+            <guid>5258530</guid>
+            <pubDate>Fri, 04 Dec 2026 05:33:17 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【英飞凌与欧菲光iToF 3D视觉方案落地启元人形机器人】近日，英飞凌与欧菲光在3D视觉领域取得新的业务进展。基于英飞凌REAL3™ iToF技术打造的3D视觉感知方案，已成功应用于人形机器人，并正式搭载于全新发布的启元人形机器人，助力其实现更加精准、可靠的空间感知。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6370788.d.html</link>
-            <guid>5256161</guid>
-            <pubDate>Thu, 03 Dec 2026 04:15:41 GMT</pubDate>
+            <title><![CDATA[中证500指数期货连续主力合约日内跌3%，现报6372.40点。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9849692.d.html</link>
+            <guid>5258529</guid>
+            <pubDate>Fri, 04 Dec 2026 05:33:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【中央军委印发《关于加强和改进选人用人工作的若干措施》】中央军委日前印发《关于加强和改进选人用人工作的若干措施》（以下简称《若干措施》）。 《若干措施》坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻习近平党建思想，深入贯彻习近平强军思想，贯彻持之以恒推进全面从严治党战略部署，贯彻新时代党的组织路线，落实军队好干部标准，适应新的形势任务要求，进一步明确军队选人用人工作重大问题和相关程序机制办法，旨在强化党管干部、组织选人，坚持为党选人、为战育人指向，持续纯正选人用人政治生态，大力选拔任用对党忠诚、表里如一、担当尽责、实绩突出、清正廉洁的干部，为强军事业发展提供坚强组织保证。 《若干措施》围绕加强和改进选人用人工作，突出政治引领、坚持体系施策、注重务实管用，从立牢根本遵循、改进考核工作、规范晋升任用、正规交流秩序、强化监督制约等方面提出一系列举措，赓续传承我党我军干部工作优良传统，着力严肃纪律规矩、规范权力运行、树牢用人导向，提高选人用人科学性公信力，努力建设一支政治过硬、本领高强、作风优良、纪律严明的高素质干部队伍。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2275792.d.html</link>
-            <guid>5256160</guid>
-            <pubDate>Thu, 03 Dec 2026 04:15:32 GMT</pubDate>
+            <title><![CDATA[【通用设备板块震荡走弱，国机精工、汇洲智能跌停】通用设备板块震荡走弱，国机精工、汇洲智能跌停，春晖智控跌超13%，钶锐锶、沃尔德、昆船智能、致远新能等跟跌。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmn9660226.d.html</link>
+            <guid>5258528</guid>
+            <pubDate>Fri, 04 Dec 2026 05:32:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[摩根大通将施耐德电气目标价从310欧元下调至240欧元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6370321.d.html</link>
-            <guid>5256159</guid>
-            <pubDate>Thu, 03 Dec 2026 04:14:36 GMT</pubDate>
+            <title><![CDATA[纽约期金失守3680美元/盎司，日内跌2.43%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2579142.d.html</link>
+            <guid>5258527</guid>
+            <pubDate>Fri, 04 Dec 2026 05:32:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[博雷顿：签订战略合作框架协议，拟在莫桑比克合作投资最多8亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9051240.d.html</link>
-            <guid>5256158</guid>
-            <pubDate>Thu, 03 Dec 2026 04:13:50 GMT</pubDate>
+            <title><![CDATA[算力硬件股持续走低，中京电子跌停，天承科技、德福科技跌超10%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5802562.d.html</link>
+            <guid>5258526</guid>
+            <pubDate>Fri, 04 Dec 2026 05:32:42 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【思科瑞：文昌项目建设按计划推进，尚未产生实质性营收】思科瑞在2026年第三季度业绩说明会上表示，文昌项目由子公司海南国星飞测实施，目前项目建设按计划推进，尚未产生实质性营收。项目后续仍要完成设备调试、方法验证、客户认可及产能爬坡等工作。项目重大进展达到披露标准后，公司将及时披露。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9050810.d.html</link>
-            <guid>5256157</guid>
-            <pubDate>Thu, 03 Dec 2026 04:13:24 GMT</pubDate>
+            <title><![CDATA[现货黄金日内跌2%，现报3658.08美元/盎司。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmn9659631.d.html</link>
+            <guid>5258525</guid>
+            <pubDate>Fri, 04 Dec 2026 05:32:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[摩根大通将法国兴业银行目标价从83欧元上调至85欧元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9050731.d.html</link>
-            <guid>5256156</guid>
-            <pubDate>Thu, 03 Dec 2026 04:13:21 GMT</pubDate>
+            <title><![CDATA[港股深圳控股午后拉升，涨近60%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9848991.d.html</link>
+            <guid>5258524</guid>
+            <pubDate>Fri, 04 Dec 2026 05:32:16 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【清华博士团队切入商业探月，拓宇揽月产品样机完成总装】证券时报记者从北京拓宇揽月航天科技有限公司（下称“拓宇揽月”）获悉，该公司月球探测器产品样机已完成方案评审及总装，目前正在推进地面模拟试验。拓宇揽月由清华博士团队发起，核心成员包括航天院所深空任务相关型号工程师、高校科研人员等。公司主要开展地月运输服务，拟提供覆盖地球出发、进入地月空间、月面软着陆、月面部署及月面起飞返回等环节的运输服务。目前，拓宇揽月已与安徽省安庆市签约落地，将在安庆布局试验基地，开展月球模拟测试。12月7日，拓宇揽月将携在研的主力产品缩比模型首次于珠海航展正式对外亮相。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9050572.d.html</link>
-            <guid>5256155</guid>
-            <pubDate>Thu, 03 Dec 2026 04:13:03 GMT</pubDate>
+            <title><![CDATA[现货黄金失守3660美元/盎司，日内跌1.98%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2578153.d.html</link>
+            <guid>5258523</guid>
+            <pubDate>Fri, 04 Dec 2026 05:31:48 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【特朗普反对更名约翰·韦恩机场】据法新社12月2日报道，美国总统特朗普2日称“100%反对”加利福尼亚州一个县将约翰·韦恩机场更名的决定。美国西部片的传奇人物约翰·韦恩，被指责发表了一些种族主义和歧视的言论。特朗普在“真实社交”网站上发文说：“联邦政府100%反对这一决定，会就此采取行动。”不过他没有说会是什么样的行动。在结束激烈的争论后，加利福尼亚州奥兰治县决定将机场更名为“奥兰治县机场”。（参考消息）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9050513.d.html</link>
-            <guid>5256154</guid>
-            <pubDate>Thu, 03 Dec 2026 04:12:58 GMT</pubDate>
+            <title><![CDATA[日经225指数延续跌势，最新下跌2.52%，报60,054.60点。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2578059.d.html</link>
+            <guid>5258522</guid>
+            <pubDate>Fri, 04 Dec 2026 05:31:41 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【李斌：我们股价这两天有点压力也合理 不能被这个资本市场短期的变化去忽略掉了我们经营的实质】蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO李斌表示，“我们股价这两天有点压力也合理，四季度展望就在那，前面几个季度挺好的，四季度跟去年比交付量就是降了，这个其实也很正常的，资本市场都是很合理的，投资者就是拿自己的钱在投资，我们要尊重他们的选择，但是我们自己肯定不能被这个资本市场短期的变化去忽略掉了我们经营的实质。”他说，今年如果不是内存涨落，蔚来能多几十亿的利润，明年盈利水平能不能持续提升，如果经营是稳健的，资本市场高就高，低就低一点。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2273694.d.html</link>
-            <guid>5256153</guid>
-            <pubDate>Thu, 03 Dec 2026 04:12:36 GMT</pubDate>
+            <title><![CDATA[碳酸锂连续主力合约日内跌4%，现报85320.00元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2577720.d.html</link>
+            <guid>5258521</guid>
+            <pubDate>Fri, 04 Dec 2026 05:31:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【武汉凡谷：将与客户保持密切沟通 努力做好6G相关预研及技术储备】武汉凡谷12月3日在互动平台表示，6G作为下一代通信技术，目前尚处技术研发、标准制定和试验验证阶段。公司将持续跟踪6G技术发展动态，与客户保持密切沟通，努力做好6G相关的预研及技术储备，为公司未来发展创造良好的条件。但6G尚存在技术和商用节奏的不确定性，请广大投资者注意投资风险。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6369100.d.html</link>
-            <guid>5256152</guid>
-            <pubDate>Thu, 03 Dec 2026 04:12:11 GMT</pubDate>
+            <title><![CDATA[沪深两市成交额超1.5万亿元，较上日此时放量2938亿元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2577488.d.html</link>
+            <guid>5258520</guid>
+            <pubDate>Fri, 04 Dec 2026 05:31:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【日本熊本县熊本地区发生4.5级地震】据日本气象厅发布的消息，当地时间3日13时01分左右，日本熊本县熊本地区发生4.5级地震，震源深度10千米，最大震感为震度4。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9048922.d.html</link>
-            <guid>5256151</guid>
-            <pubDate>Thu, 03 Dec 2026 04:10:45 GMT</pubDate>
+            <title><![CDATA[白银连续主力合约日内跌2%，现报10407.00元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2576802.d.html</link>
+            <guid>5258519</guid>
+            <pubDate>Fri, 04 Dec 2026 05:30:14 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【李斌：一味打价格战不可持续，很多汽车公司都被低估】蔚来近日发布2026年三季度财报。三季度总营收339.6亿元，同比增长55.8%；实现经营利润1.2亿元，净利润8.4亿元，连续四个季度盈利。财报发布后，蔚来举办小范围媒体沟通会，蔚来创始人、董事长、CEO李斌提到，现在确实很多刚性的成本规模不经济的，因为现在智能电动汽车的很多成本结构变了，芯片和集成电路半导体占的比例非常高，稍微有点波动，保供还要花额外的钱。“这个时候如果一味去打价格战你得到了什么呢？这就有点问题了，其实你的边际收益，边际的毛利其实是没有增加的，可能是下降的。”他强调，在资本市场，现在整个汽车行业都不被看好，很多汽车公司都是被低估的。其实还是要回到商业本质，本质就是价值创造到底在哪里。（新浪科技）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9048191.d.html</link>
-            <guid>5256150</guid>
-            <pubDate>Thu, 03 Dec 2026 04:09:31 GMT</pubDate>
+            <title><![CDATA[钯金期货日内跌3%，现报924.50美元/盎司。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2576730.d.html</link>
+            <guid>5258518</guid>
+            <pubDate>Fri, 04 Dec 2026 05:30:06 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【小红书在广州设立南枝门诊部 含AI及医疗相关业务】企查查APP显示，近日，广州南枝门诊部有限公司成立，经营范围包含：医院管理；远程健康管理服务；人工智能公共服务平台技术咨询服务；医疗服务；诊所服务等。企查查股权穿透显示，该公司由小红书关联公司行吟信息科技（上海）有限公司全资持股。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9046937.d.html</link>
-            <guid>5256149</guid>
-            <pubDate>Thu, 03 Dec 2026 04:07:34 GMT</pubDate>
+            <title><![CDATA[锡连续主力合约日内跌5%，现报309600.00元。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9847504.d.html</link>
+            <guid>5258517</guid>
+            <pubDate>Fri, 04 Dec 2026 05:30:06 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津】12月2日至3日，朝鲜劳动党总书记、国务委员长金正恩在中共中央政治局常委、全国政协主席王沪宁陪同下访问天津。金正恩参观考察了天津市规划展览馆、天津港、古文化街和有关企业，听取情况介绍，实地了解中国在基础设施建设、城市规划、公共文化设施、民生产业发展等方面的做法和经验。他表示，中国的发展为朝方提供了值得学习的典范。朝方希同中方加强各层级交往，推动两国关系取得更大发展。王沪宁表示，此访期间，习近平总书记同金正恩总书记同志长时间深入交流，共同为中朝关系作出顶层设计和战略指引。访问取得圆满成功。中方愿同朝方加强战略协作与务实合作，深化现代化建设经验交流，推动中朝关系迈向更高水平。陈敏尔参加上述活动。(新华社)]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9046020.d.html</link>
-            <guid>5256148</guid>
-            <pubDate>Thu, 03 Dec 2026 04:06:11 GMT</pubDate>
+            <title><![CDATA[纽约期银失守44美元/盎司，日内跌5.18%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9847461.d.html</link>
+            <guid>5258516</guid>
+            <pubDate>Fri, 04 Dec 2026 05:30:02 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[朝鲜劳动党总书记、国务委员长金正恩12月2日下午参观考察了天津市古文化街，并走进特色商店。（央视）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2267561.d.html</link>
-            <guid>5256146</guid>
-            <pubDate>Thu, 03 Dec 2026 04:03:43 GMT</pubDate>
+            <title><![CDATA[LME伦铜日内跌超2.00%，现报12175.460美元/吨。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmn9658042.d.html</link>
+            <guid>5258515</guid>
+            <pubDate>Fri, 04 Dec 2026 05:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【金正恩参观天津市规划展览馆】12月2日下午，朝鲜劳动党总书记、国务委员长金正恩访问天津。金正恩参观考察了天津市规划展览馆，实地了解中国在基础设施建设、城市规划、公共文化设施等方面的做法和经验。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6364906.d.html</link>
-            <guid>5256145</guid>
-            <pubDate>Thu, 03 Dec 2026 04:03:28 GMT</pubDate>
+            <title><![CDATA[纽约期银日内跌5%，现报44.06美元/盎司。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2576638.d.html</link>
+            <guid>5258514</guid>
+            <pubDate>Fri, 04 Dec 2026 05:29:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【DeepSeek开源昇腾推理代码，“国模+国芯”的产业趋势有望延续，创业板算力ETF华夏（158041）获1.5亿元净申购】12月3日，创业板算力ETF华夏（158041）低开高走，截止午盘涨幅0.66%，成交额5.81亿元。资金流向方面，昨日获得1.51亿元净申购，近五日获净流入4亿元，最新规模14亿元。消息面，DeepSeek正式开源DeepInfer在华为昇腾平台上的生产级推理代码，该版本系统性优化核心算子、通信与内存管理、推理流程与任务调度等模块，在华为昇腾平台上实现全球第一梯队的低延迟和经济性，可在生产环境中承接DeepSeek V4.1 Flash的大规模用户流量。国联民生证券认为，“国产大模型在国产算力底座上推理平权”有望成为AI 产业的跨年主线：海外算力限制延伸至远程访问与代工交付，本土训练、推理及工具链自主需求提升；同时，超节点进入规模化部署阶段，国产算力承接海外Token需求，“国模+国芯”的产业趋势有望延续。 招商证券表示，在BIS管控趋严背景下，国产芯片需求有望进一步增长，国产芯片生态持续完善、模型适配深化与硬件迭代正在形成正向循环，芯片出货增长叠加超节点规模化落地，有望同时带来配套需求扩容与产品规格升级，推动配套CPU与存储、先进封装、高速互联芯片、光模块及光连接、PCB与连接器、液冷温控、供电及整机集成等关键环节受益，其中具备技术积累、客户认证及规模交付能力的供应商有望优先承接增量需求。资料显示，创业板算力ETF华夏（158041）紧密跟踪创业板算力基础设施指数，指数聚焦AI算力基础设施产业链，是一键布局算力硬件核心环节的便捷工具。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9043642.d.html</link>
-            <guid>5256144</guid>
-            <pubDate>Thu, 03 Dec 2026 04:03:21 GMT</pubDate>
+            <title><![CDATA[【特朗普一天赦免63人，涉毒品犯罪与《清洁空气法》违法者】当地时间12月3日，美国总统特朗普签署了63项赦免令和减刑令，其中包括因毒品罪名及违反《清洁空气法》而被定罪的人士。特朗普在第二任期内的赦免行动主要针对他的朋友、盟友、知名人士以及其他他认为遭到不公正起诉的人。根据对司法部记录的统计，12月3日之前，特朗普在第二任期内已发布约220项赦免令。此外，他还颁布了一项全面赦免令，旨在赦免2021年1月6日美国国会大厦骚乱事件后被控犯罪的1500余人。据统计，特朗普第二任期的赦免数量已超过其第一任期的总数（144项），也是自比尔·克林顿总统执政以来的最高数字。前总统拜登共发布约80项赦免令，奥巴马在两个任期内共发布212项赦免令，特朗普之前的上一任共和党总统小布什在两个任期内共发布189项赦免令。（澎湃）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2576479.d.html</link>
+            <guid>5258513</guid>
+            <pubDate>Fri, 04 Dec 2026 05:29:39 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【三种流感毒株同时活跃 专家教你这样应对 】冬春季是流感等呼吸道传染病的高发季节。当前，我国甲型H1N1、甲型H3N2、乙型Victoria系三种毒株同时活跃。中国疾控中心发布的2026年第48周第937期中国流感监测周报显示，南、北方省份流感病毒检测阳性率上升，全国检出流感阳性样本中甲型H1N1占比73.8%，甲型H3N2占比6.4%，乙型Victoria系占比19.8%。“对比往年单一或两种毒株主导的流行模式，本轮流感最大的不同在于三类毒株共同参与传播，且占比持续变动。”华中科技大学同济医学院附属同济医院公共卫生科副主任刘伟说。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2266939.d.html</link>
-            <guid>5256143</guid>
-            <pubDate>Thu, 03 Dec 2026 04:03:07 GMT</pubDate>
+            <title><![CDATA[现货白银失守44美元/盎司，日内跌4.16%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9847156.d.html</link>
+            <guid>5258512</guid>
+            <pubDate>Fri, 04 Dec 2026 05:29:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【港股午评：恒生指数跌0.84%，恒生科技指数跌0.69%】阿里健康跌2.26%，长实集团跌2.50%，小鹏集团-W跌2.61%，申洲国际跌2.64%，金沙中国有限公司跌2.70%，蒙牛乳业跌2.75%，理想汽车-W跌2.98%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqep0438950.d.html</link>
-            <guid>5256142</guid>
-            <pubDate>Thu, 03 Dec 2026 04:01:02 GMT</pubDate>
+            <title><![CDATA[【中国移动旗下基金入股绳驱机器人企业弦引未来】企查查APP显示，近日，安徽弦引未来科技有限公司发生工商变更，新增中国移动旗下北京中移数字新经济产业基金合伙企业（有限合伙）为股东，注册资本增至825.62万元，同时，公司主要人员亦发生变更。企查查信息显示，弦引未来成立于2025年9月，法定代表人为陶彦博，现由北京思弦共创咨询合伙企业（有限合伙）、阿里旗下杭州灏月企业管理有限公司等及上述新增股东共同持股。官网显示，弦引未来是一家专注于“绳驱机器人+具身智能”领域的创新企业。]]></title>
+            <guid>5258511</guid>
+            <pubDate>Fri, 04 Dec 2026 05:28:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【12月3日午间涨停分析】创业板指微涨0.02%，全市场超4100股飘红，化工股掀涨停潮。常山北明6连板，一图看懂>>]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9041619.d.html</link>
-            <guid>5256141</guid>
-            <pubDate>Thu, 03 Dec 2026 04:00:41 GMT</pubDate>
+            <title><![CDATA[【对黄仁勋发起“逆天”提问的参议员肯尼迪称，“黄先生的表现像条被困住的鲶鱼一样，翻来覆去、摇摆不定，显然受过律师‘精心指导’”】据RT今日俄罗斯，“黄先生的表现像条被困住的鲶鱼一样，翻来覆去、摇摆不定。”——当地时间12月3日，黄仁勋听证会上频频发起“逆天”提问的参议员约翰·肯尼迪在接受美国有线电视新闻网采访时称，黄仁勋的表现受过律师“精心指导”，他一直在逃避问题。 肯尼迪表示：“你知道的，他（黄仁勋）显然是受过律师的‘精心指导’。但说真的，还不如干脆别露面呢，总好过跑来作证，却表现得如此明显，看起来就像是在闪烁其词、试图逃避问题。” 肯尼迪接着表示，另一名民主党参议员沃伦可能要求他再回来参加作证，其他委员会可能也会要求他参加听证会。但他也表示，他不会给出黄仁勋需要辞职的结论，“我想再给他一次机会”。（中新社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2575747.d.html</link>
+            <guid>5258510</guid>
+            <pubDate>Fri, 04 Dec 2026 05:27:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【太原邮政分公司宣布21个官方新媒体账号失效：大部分账号无法对接】中国邮政集团有限公司太原市分公司日前发文称，近期，该单位在互联网平台新媒体账号排查工作中核查发现，“太原邮政分销（ty-yzfx）”等21个微信公众号早年经单位同意开设，目前相关授权已全部收回，不再纳入单位官方新媒体统一管理，不属于当前单位有效官方新媒体账号。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6362846.d.html</link>
-            <guid>5256140</guid>
-            <pubDate>Thu, 03 Dec 2026 03:59:44 GMT</pubDate>
+            <title><![CDATA[【CPO板块持续下挫，天孚通信跌超10%】CPO板块持续下挫，天孚通信、炬光科技、德福科技跌超10%，泰晶科技、中京电子此前跌停。光迅科技、腾景科技、德科立跟跌。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5798978.d.html</link>
+            <guid>5258509</guid>
+            <pubDate>Fri, 04 Dec 2026 05:27:18 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[印尼总统：发现价值超过2000亿美元的新稀土储量。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2263766.d.html</link>
-            <guid>5256139</guid>
-            <pubDate>Thu, 03 Dec 2026 03:58:39 GMT</pubDate>
+            <title><![CDATA[【最高补贴5000元 广州追加1000万元促汽车消费】据广州日报，12月4日上午10时，广州追加1000万元，促进2026广州国际车展“流量”就地转化，共同激活全市汽车消费活力。本次补贴活动，将联动全市600多家汽车经销商开展促进汽车消费活动，面向个人消费者派发“购车资格券”，叠加车企让利、金融支持等多重优惠，个人消费者在展会现场购车，即可领取最高补贴5000元/辆。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2575363.d.html</link>
+            <guid>5258508</guid>
+            <pubDate>Fri, 04 Dec 2026 05:26:56 GMT</pubDate>
         </item>
     </channel>
 </rss>
